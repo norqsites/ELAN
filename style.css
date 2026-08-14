@@ -1,0 +1,1977 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b0a;
+    color: #f3eee4;
+    font-family: "DM Sans", sans-serif;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   VARIABLES
+========================================= */
+
+:root {
+
+    --black: #0b0b0a;
+
+    --charcoal: #151513;
+
+    --ivory: #f3eee4;
+
+    --muted: #a9a49a;
+
+    --gold: #b8a47a;
+
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.nav {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 32px 48px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 100;
+
+}
+
+
+.logo {
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 22px;
+
+    letter-spacing: 0.12em;
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    gap: 40px;
+
+}
+
+
+.nav-links a {
+
+    position: relative;
+
+    font-size: 10px;
+
+    letter-spacing: 0.18em;
+
+    color: var(--muted);
+
+    transition: color 0.3s ease;
+
+}
+
+
+.nav-links a:hover {
+
+    color: var(--ivory);
+
+}
+
+
+/* Small gold line */
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 1px;
+
+    background: var(--gold);
+
+    transition: width 0.4s ease;
+
+}
+
+
+.nav-links a:hover::after {
+
+    width: 100%;
+
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    position: relative;
+
+    height: 100vh;
+
+    min-height: 700px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 5;
+
+    margin-left: 10vw;
+
+    margin-top: -20px;
+
+}
+
+
+.eyebrow {
+
+    margin-bottom: 28px;
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    letter-spacing: 0.25em;
+
+}
+
+
+.hero-title {
+
+    font-family: "Playfair Display", serif;
+
+    font-weight: 400;
+
+    font-size: clamp(70px, 10vw, 150px);
+
+    line-height: 0.82;
+
+    letter-spacing: -0.045em;
+
+}
+
+
+.hero-description {
+
+    margin-top: 42px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    letter-spacing: 0.04em;
+
+}
+
+
+/* =========================================
+   WATCH
+========================================= */
+
+.watch-wrapper {
+
+    position: absolute;
+
+    width: min(48vw, 650px);
+
+    right: 8vw;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+}
+
+
+.hero-watch {
+
+    width: 100%;
+
+    object-fit: contain;
+
+    filter: contrast(1.05);
+
+}
+
+
+/* =========================================
+   SCROLL INDICATOR
+========================================= */
+
+.scroll-indicator {
+
+    position: absolute;
+
+    bottom: 35px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--muted);
+
+    font-size: 9px;
+
+    letter-spacing: 0.22em;
+
+}
+
+
+.scroll-arrow {
+
+    color: var(--gold);
+
+    font-size: 16px;
+
+}
+
+
+/* =========================================
+   PLACEHOLDER SECTIONS
+========================================= */
+
+.watch-scroll,
+.parallax,
+.collection,
+.final-cta {
+
+    min-height: 100vh;
+
+}
+
+
+/* =========================================
+   WATCH SCROLL EXPERIENCE
+========================================= */
+
+.watch-scroll {
+
+    position: relative;
+
+    height: 400vh;
+
+    background: #0b0b0a;
+
+}
+
+
+/* =========================================
+   PINNED VIEWPORT
+========================================= */
+
+.watch-scroll-inner {
+
+    position: sticky;
+
+    top: 0;
+
+    height: 100vh;
+
+    width: 100%;
+
+    overflow: hidden;
+
+}
+
+
+/* =========================================
+   EDITORIAL COPY
+========================================= */
+
+.scroll-copy {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    padding-left: 10vw;
+
+    z-index: 5;
+
+}
+
+
+.scroll-line {
+
+    position: absolute;
+
+    display: flex;
+
+    flex-direction: column;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(70px, 9vw, 140px);
+
+    line-height: 0.85;
+
+    letter-spacing: -0.05em;
+
+}
+
+
+.scroll-line span {
+
+    display: block;
+
+}
+
+
+/* Initial states */
+
+.line-1 {
+
+    opacity: 1;
+
+}
+
+
+.line-2,
+.line-3,
+.line-4 {
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+}
+
+
+/* =========================================
+   MOVING WATCH
+========================================= */
+
+.scroll-watch-wrapper {
+
+    position: absolute;
+
+    width: min(42vw, 600px);
+
+    right: 8vw;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 3;
+    transition: filter 0.4s ease;
+
+}
+
+
+.scroll-watch {
+    width: 100%;
+    object-fit: contain;
+    filter: contrast(1.05) brightness(0.95);
+}
+
+
+/* =========================================
+   PROGRESS
+========================================= */
+
+.scroll-progress {
+
+    position: absolute;
+
+    right: 40px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 9px;
+
+    letter-spacing: 0.15em;
+
+    color: #8c887f;
+
+    z-index: 10;
+
+}
+
+
+.progress-line {
+
+    width: 1px;
+
+    height: 80px;
+
+    background: #302e29;
+
+    position: relative;
+
+}
+
+
+.progress-fill {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 1px;
+
+    height: 0%;
+
+    background: #b8a47a;
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .nav {
+
+        padding: 24px;
+
+    }
+
+    .nav-links {
+
+        gap: 18px;
+
+    }
+
+    .nav-links a {
+
+        font-size: 8px;
+
+    }
+
+    .hero {
+
+        min-height: 650px;
+
+        align-items: flex-start;
+
+    }
+
+    .hero-content {
+
+        margin-left: 24px;
+
+        margin-top: 25vh;
+
+    }
+
+    .hero-title {
+
+        font-size: clamp(60px, 17vw, 100px);
+
+    }
+
+    .hero-description {
+
+        margin-top: 28px;
+
+    }
+
+    .watch-wrapper {
+
+        width: 85vw;
+
+        right: -5vw;
+
+        top: 63%;
+
+        opacity: 0.9;
+
+    }
+
+    .scroll-indicator {
+
+        bottom: 20px;
+
+    }
+
+}
+
+/* =========================================
+   HERO ANIMATION STATES
+========================================= */
+
+.logo,
+.hero-title span,
+.hero-description,
+.eyebrow,
+.watch-wrapper,
+.scroll-indicator {
+    will-change: transform, opacity;
+}
+
+
+/* Keep title lines separate */
+
+.hero-title span {
+    display: block;
+}
+
+
+
+/* =========================================
+   PARALLAX PHOTOGRAPHY
+========================================= */
+
+.parallax-section {
+    position: relative;
+
+    height: 100vh;
+
+    background: #080808;
+
+    color: #f3eee5;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   PARALLAX STAGE
+========================================= */
+
+.parallax-stage {
+    position: sticky;
+
+    top: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   BACKGROUND IMAGE
+========================================= */
+
+.parallax-background {
+    position: absolute;
+
+    inset: -8%;
+
+    overflow: hidden;
+
+    z-index: 1;
+}
+
+
+.parallax-background img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================================
+   DARK OVERLAY
+========================================= */
+
+.parallax-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.38);
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   MAIN WATCH
+========================================= */
+
+.parallax-watch {
+    position: absolute;
+
+    width: min(42vw, 620px);
+
+    right: 10vw;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 4;
+
+    will-change: transform;
+}
+
+
+.parallax-watch img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* =========================================
+   EDITORIAL TITLE
+========================================= */
+
+.parallax-title {
+    position: absolute;
+
+    left: 8vw;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 5;
+
+    display: flex;
+
+    flex-direction: column;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(70px, 10vw, 170px);
+
+    line-height: 0.82;
+
+    letter-spacing: -0.05em;
+
+    white-space: nowrap;
+
+    will-change: transform;
+}
+
+
+.parallax-title span:first-child {
+    margin-left: 0;
+}
+
+
+.parallax-title span:last-child {
+    margin-left: 7vw;
+
+    font-style: italic;
+
+    color: rgba(243, 238, 229, 0.88);
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.parallax-description {
+    position: absolute;
+
+    left: 8vw;
+
+    bottom: 15%;
+
+    max-width: 220px;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    color: rgba(243, 238, 229, 0.72);
+
+    z-index: 6;
+
+    will-change: transform;
+}
+
+
+/* =========================================
+   EDITORIAL LABEL
+========================================= */
+
+.parallax-label {
+    position: absolute;
+
+    left: 8vw;
+    right: 8vw;
+
+    top: 40px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 9px;
+
+    letter-spacing: 0.25em;
+
+    text-transform: uppercase;
+
+    color: rgba(243, 238, 229, 0.7);
+
+    z-index: 7;
+}
+/* =========================================
+   MOBILE PARALLAX
+========================================= */
+
+@media (max-width: 768px) {
+
+    .parallax-section {
+
+        height: 150vh;
+
+    }
+
+
+    .parallax-background {
+
+        inset: -5%;
+
+    }
+
+
+    .parallax-watch {
+
+        width: 65vw;
+
+        right: 5vw;
+
+        top: 58%;
+
+    }
+
+
+    .parallax-title {
+
+        left: 7vw;
+
+        top: 30%;
+
+        font-size: clamp(
+            55px,
+            16vw,
+            90px
+        );
+
+    }
+
+
+    .parallax-description {
+
+        left: 7vw;
+
+        bottom: 8%;
+
+    }
+
+
+    .parallax-label {
+
+        left: 7vw;
+
+        right: 7vw;
+
+    }
+
+    @media (max-width: 768px) {
+
+    .parallax-section {
+        height: 150vh;
+    }
+
+    .parallax-title {
+        left: 7vw;
+
+        top: 35%;
+
+        font-size: clamp(
+            52px,
+            15vw,
+            90px
+        );
+    }
+
+    .parallax-title span:last-child {
+        margin-left: 8vw;
+    }
+
+    .parallax-watch {
+        width: 65vw;
+
+        right: 5vw;
+
+        top: 62%;
+    }
+
+    .parallax-description {
+        left: 7vw;
+
+        bottom: 9%;
+
+        font-size: 11px;
+
+        max-width: 180px;
+    }
+
+    .parallax-label {
+        left: 7vw;
+        right: 7vw;
+
+        top: 25px;
+
+        font-size: 8px;
+    }
+
+    .parallax-stage::before {
+        left: 7vw;
+
+        top: 43px;
+
+        width: 30px;
+    }
+
+}
+/* =========================================
+   MOBILE COLLECTION
+========================================= */
+
+.collection {
+
+    padding: 12vh 7vw;
+
+}
+
+
+.collection-header {
+
+    margin-bottom: 12vh;
+
+}
+
+
+.collection-item,
+.collection-item-reverse {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: auto;
+
+    margin-bottom: 15vh;
+
+}
+
+
+.collection-item-reverse
+.collection-image {
+
+    order: 1;
+
+}
+
+
+.collection-item-reverse
+.collection-info {
+
+    order: 2;
+
+}
+
+
+.collection-image {
+
+    width: 100%;
+
+}
+
+
+.collection-info {
+
+    padding:
+        35px
+        0
+        0;
+
+}
+
+
+.collection-info h3 {
+
+    font-size:
+        clamp(
+            48px,
+            14vw,
+            75px
+        );
+
+}
+
+
+.collection-number {
+
+    position: relative;
+
+    margin-bottom: 20px;
+
+}
+
+
+.collection-link {
+
+    margin-top: 25px;
+
+}
+
+/* =========================================
+   MOBILE CTA
+========================================= */
+
+.final-cta {
+
+    min-height: 100svh;
+
+}
+
+
+.cta-inner {
+
+    padding:
+        8vh
+        7vw;
+
+}
+
+
+.cta-label {
+
+    margin-bottom: 45px;
+
+}
+
+
+.cta-title {
+
+    font-size:
+        clamp(
+            65px,
+            17vw,
+            100px
+        );
+
+}
+
+
+.cta-title span:last-child {
+
+    margin-left: 10vw;
+
+}
+
+
+.cta-description {
+
+    margin-top: 45px;
+
+}
+
+
+.cta-footer {
+
+    left: 7vw;
+
+    right: 7vw;
+
+    bottom: 25px;
+
+}
+
+
+.cta-footer span:nth-child(2) {
+
+    display: none;
+
+}
+
+
+.cta-button {
+
+    margin-top: 35px;
+
+}
+}
+
+
+/* =========================================
+   COLLECTION
+========================================= */
+
+.collection {
+
+    position: relative;
+
+    padding: 15vh 8vw;
+
+    background: #0b0b0a;
+
+}
+
+
+/* =========================================
+   COLLECTION HEADER
+========================================= */
+
+.collection-header {
+
+    max-width: 600px;
+
+    margin-bottom: 18vh;
+
+}
+
+
+.collection-header > span {
+
+    display: block;
+
+    margin-bottom: 30px;
+
+    color: #b8a47a;
+
+    font-size: 8px;
+
+    letter-spacing: 0.2em;
+
+}
+
+
+.collection-header h2 {
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(
+        70px,
+        11vw,
+        160px
+    );
+
+    font-weight: 400;
+
+    line-height: 0.82;
+
+    letter-spacing: -0.06em;
+
+}
+
+
+.collection-header p {
+
+    margin-top: 35px;
+
+    max-width: 300px;
+
+    color: #8f8a81;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================
+   COLLECTION ITEM
+========================================= */
+
+.collection-item {
+
+    position: relative;
+
+    min-height: 90vh;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1.2fr;
+
+    align-items: center;
+
+    column-gap: 5vw;
+
+    margin-bottom: 20vh;
+
+}
+
+
+/* =========================================
+   NUMBER
+========================================= */
+
+.collection-number {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    color: #6c675e;
+
+    font-size: 9px;
+
+    letter-spacing: 0.2em;
+
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.collection-image {
+
+    position: relative;
+
+    overflow: hidden;
+
+    cursor: none;
+
+}
+
+
+.collection-image::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border: 1px solid
+        rgba(184, 164, 122, 0.2);
+
+    pointer-events: none;
+
+}
+
+
+.collection-image img {
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 5;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.8s
+        cubic-bezier(
+            0.16,
+            1,
+            0.3,
+            1
+        );
+
+}
+
+
+/* =========================================
+   PRODUCT INFO
+========================================= */
+
+.collection-info {
+
+    padding: 5vw;
+
+}
+
+
+.collection-info > span {
+
+    display: block;
+
+    margin-bottom: 25px;
+
+    color: #b8a47a;
+
+    font-size: 9px;
+
+    letter-spacing: 0.25em;
+
+}
+
+
+.collection-info h3 {
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(
+        45px,
+        6vw,
+        90px
+    );
+
+    font-weight: 400;
+
+    line-height: 0.9;
+
+    letter-spacing: -0.04em;
+
+}
+
+
+.collection-info p {
+
+    max-width: 250px;
+
+    margin-top: 30px;
+
+    color: #858077;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================
+   DISCOVER LINK
+========================================= */
+
+.collection-link {
+
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 35px;
+
+    color: #e8e3d9;
+
+    font-size: 9px;
+
+    letter-spacing: 0.2em;
+
+    text-decoration: none;
+
+}
+
+
+.collection-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -7px;
+
+    width: 0;
+
+    height: 1px;
+
+    background: #b8a47a;
+
+    transition: width 0.5s ease;
+
+}
+
+
+.collection-link:hover::after {
+
+    width: 100%;
+
+}
+
+
+.collection-link span {
+
+    color: #b8a47a;
+
+    transition:
+        transform 0.4s ease;
+
+}
+
+
+.collection-link:hover span {
+
+    transform:
+        translate(4px, -4px);
+
+}
+
+
+/* =========================================
+   REVERSE PRODUCT
+========================================= */
+
+.collection-item-reverse {
+
+    grid-template-columns:
+        1.2fr
+        1fr;
+
+}
+
+
+.collection-item-reverse
+.collection-image {
+
+    order: 2;
+
+}
+
+
+.collection-item-reverse
+.collection-info {
+
+    order: 1;
+
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.final-cta {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    background: #e9e3d7;
+
+    color: #11110f;
+
+    overflow: hidden;
+
+}
+
+
+.cta-inner {
+
+    position: relative;
+
+    min-height: 100vh;
+
+    padding:
+        8vh
+        8vw;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.cta-label {
+
+    margin-bottom: 60px;
+
+    color: #756f64;
+
+    font-size: 8px;
+
+    letter-spacing: 0.25em;
+
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.cta-title {
+
+    display: flex;
+
+    flex-direction: column;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            90px,
+            14vw,
+            210px
+        );
+
+    font-weight: 400;
+
+    line-height: 0.78;
+
+    letter-spacing: -0.07em;
+
+}
+
+
+.cta-title span:last-child {
+
+    margin-left: 8vw;
+
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.cta-description {
+
+    max-width: 280px;
+
+    margin-top: 55px;
+
+    color: #69645c;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   CTA BUTTON
+========================================= */
+
+.cta-button {
+
+    position: relative;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+    margin-top: 45px;
+
+    padding:
+        18px
+        24px;
+
+    border: 1px solid
+        rgba(17, 17, 15, 0.35);
+
+    color: #11110f;
+
+    text-decoration: none;
+
+    font-size: 9px;
+
+    letter-spacing: 0.2em;
+
+    overflow: hidden;
+
+}
+
+
+.cta-button::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #11110f;
+
+    transform:
+        translateY(101%);
+
+    transition:
+        transform 0.5s
+        cubic-bezier(
+            0.16,
+            1,
+            0.3,
+            1
+        );
+
+}
+
+
+.cta-button span {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.cta-arrow {
+
+    color: #a48c5d;
+
+    transition:
+        transform 0.4s ease;
+
+}
+
+
+.cta-button:hover::before {
+
+    transform:
+        translateY(0);
+
+}
+
+
+.cta-button:hover {
+
+    color: #e9e3d7;
+
+}
+
+
+.cta-button:hover
+.cta-arrow {
+
+    transform:
+        translate(
+            4px,
+            -4px
+        );
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.cta-footer {
+
+    position: absolute;
+
+    left: 8vw;
+
+    right: 8vw;
+
+    bottom: 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #777166;
+
+    font-size: 8px;
+
+    letter-spacing: 0.18em;
+
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.site-nav {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    padding:
+        30px
+        5vw;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    z-index: 100;
+
+    mix-blend-mode: difference;
+
+}
+
+
+.nav-logo {
+
+    color: #ffffff;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 20px;
+
+    letter-spacing: 0.05em;
+
+    text-decoration: none;
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    gap: 35px;
+
+}
+
+
+.nav-links a {
+
+    position: relative;
+
+    color: #ffffff;
+
+    font-size: 8px;
+
+    letter-spacing: 0.2em;
+
+    text-decoration: none;
+
+}
+
+
+/* =========================================
+   NAV UNDERLINE
+========================================= */
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -7px;
+
+    width: 0;
+
+    height: 1px;
+
+    background: #b8a47a;
+
+    transition:
+        width 0.4s
+        cubic-bezier(
+            0.16,
+            1,
+            0.3,
+            1
+        );
+
+}
+
+
+.nav-links a:hover::after {
+
+    width: 100%;
+
+}
+
+@media (max-width: 768px) {
+
+    .site-nav {
+
+        padding:
+            22px
+            7vw;
+
+    }
+
+
+    .nav-links {
+
+        gap: 16px;
+
+    }
+
+
+    .nav-links a {
+
+        font-size: 7px;
+
+    }
+
+}
+/* =========================================
+   CUSTOM CURSOR
+========================================= */
+
+.custom-cursor {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 10px;
+
+    height: 10px;
+
+    border: 1px solid #b8a47a;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: 9999;
+
+    transform: translate(-50%, -50%);
+
+    opacity: 0;
+
+}
+
+
+.custom-cursor span {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    width: 2px;
+
+    height: 2px;
+
+    background: #b8a47a;
+
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+
+}
+
+
+/* =========================================
+   WATCH SCROLL TYPOGRAPHY
+========================================= */
+
+.watch-scroll-content {
+
+    position: absolute;
+
+    left: 9vw;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 4;
+
+}
+
+
+.scroll-word {
+
+    position: absolute;
+
+    width: 600px;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            4rem,
+            8vw,
+            8rem
+        );
+
+    line-height: 0.82;
+
+    letter-spacing: -0.045em;
+
+    color: #e9e3d7;
+
+    opacity: 0;
+
+}
+
+
+.scroll-word:first-child {
+
+    opacity: 1;
+
+}
+
+/* =========================================
+   PARALLAX IMAGE TREATMENT
+========================================= */
+
+.parallax-background::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.72) 0%,
+            rgba(0, 0, 0, 0.30) 45%,
+            rgba(0, 0, 0, 0.55) 100%
+        );
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   WATCH IMAGE DEPTH
+========================================= */
+
+.parallax-watch img {
+    filter:
+        drop-shadow(
+            0 35px 45px rgba(0, 0, 0, 0.55)
+        );
+
+    will-change: transform;
+}
+
+/* =========================================
+   EDITORIAL GOLD DETAIL
+========================================= */
+
+.parallax-stage::before {
+    content: "";
+
+    position: absolute;
+
+    width: 45px;
+    height: 1px;
+
+    left: 8vw;
+    top: calc(40px + 18px);
+
+    background: rgba(190, 168, 125, 0.8);
+
+    z-index: 8;
+
+    transform-origin: left;
+}
