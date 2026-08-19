@@ -503,77 +503,6 @@ a {
 
 }
 
-/* =========================================
-   MOBILE
-========================================= */
-
-@media (max-width: 768px) {
-
-    .nav {
-
-        padding: 24px;
-
-    }
-
-    .nav-links {
-
-        gap: 18px;
-
-    }
-
-    .nav-links a {
-
-        font-size: 8px;
-
-    }
-
-    .hero {
-
-        min-height: 650px;
-
-        align-items: flex-start;
-
-    }
-
-    .hero-content {
-
-        margin-left: 24px;
-
-        margin-top: 25vh;
-
-    }
-
-    .hero-title {
-
-        font-size: clamp(60px, 17vw, 100px);
-
-    }
-
-    .hero-description {
-
-        margin-top: 28px;
-
-    }
-
-    .watch-wrapper {
-
-        width: 85vw;
-
-        right: -5vw;
-
-        top: 63%;
-
-        opacity: 0.9;
-
-    }
-
-    .scroll-indicator {
-
-        bottom: 20px;
-
-    }
-
-}
 
 /* =========================================
    HERO ANIMATION STATES
@@ -803,296 +732,7 @@ a {
 
     z-index: 7;
 }
-/* =========================================
-   MOBILE PARALLAX
-========================================= */
 
-@media (max-width: 768px) {
-
-    .parallax-section {
-
-        height: 150vh;
-
-    }
-
-
-    .parallax-background {
-
-        inset: -5%;
-
-    }
-
-
-    .parallax-watch {
-
-        width: 65vw;
-
-        right: 5vw;
-
-        top: 58%;
-
-    }
-
-
-    .parallax-title {
-
-        left: 7vw;
-
-        top: 30%;
-
-        font-size: clamp(
-            55px,
-            16vw,
-            90px
-        );
-
-    }
-
-
-    .parallax-description {
-
-        left: 7vw;
-
-        bottom: 8%;
-
-    }
-
-
-    .parallax-label {
-
-        left: 7vw;
-
-        right: 7vw;
-
-    }
-
-    @media (max-width: 768px) {
-
-    .parallax-section {
-        height: 150vh;
-    }
-
-    .parallax-title {
-        left: 7vw;
-
-        top: 35%;
-
-        font-size: clamp(
-            52px,
-            15vw,
-            90px
-        );
-    }
-
-    .parallax-title span:last-child {
-        margin-left: 8vw;
-    }
-
-    .parallax-watch {
-        width: 65vw;
-
-        right: 5vw;
-
-        top: 62%;
-    }
-
-    .parallax-description {
-        left: 7vw;
-
-        bottom: 9%;
-
-        font-size: 11px;
-
-        max-width: 180px;
-    }
-
-    .parallax-label {
-        left: 7vw;
-        right: 7vw;
-
-        top: 25px;
-
-        font-size: 8px;
-    }
-
-    .parallax-stage::before {
-        left: 7vw;
-
-        top: 43px;
-
-        width: 30px;
-    }
-
-}
-/* =========================================
-   MOBILE COLLECTION
-========================================= */
-
-.collection {
-
-    padding: 12vh 7vw;
-
-}
-
-
-.collection-header {
-
-    margin-bottom: 12vh;
-
-}
-
-
-.collection-item,
-.collection-item-reverse {
-
-    display: flex;
-
-    flex-direction: column;
-
-    min-height: auto;
-
-    margin-bottom: 15vh;
-
-}
-
-
-.collection-item-reverse
-.collection-image {
-
-    order: 1;
-
-}
-
-
-.collection-item-reverse
-.collection-info {
-
-    order: 2;
-
-}
-
-
-.collection-image {
-
-    width: 100%;
-
-}
-
-
-.collection-info {
-
-    padding:
-        35px
-        0
-        0;
-
-}
-
-
-.collection-info h3 {
-
-    font-size:
-        clamp(
-            48px,
-            14vw,
-            75px
-        );
-
-}
-
-
-.collection-number {
-
-    position: relative;
-
-    margin-bottom: 20px;
-
-}
-
-
-.collection-link {
-
-    margin-top: 25px;
-
-}
-
-/* =========================================
-   MOBILE CTA
-========================================= */
-
-.final-cta {
-
-    min-height: 100svh;
-
-}
-
-
-.cta-inner {
-
-    padding:
-        8vh
-        7vw;
-
-}
-
-
-.cta-label {
-
-    margin-bottom: 45px;
-
-}
-
-
-.cta-title {
-
-    font-size:
-        clamp(
-            65px,
-            17vw,
-            100px
-        );
-
-}
-
-
-.cta-title span:last-child {
-
-    margin-left: 10vw;
-
-}
-
-
-.cta-description {
-
-    margin-top: 45px;
-
-}
-
-
-.cta-footer {
-
-    left: 7vw;
-
-    right: 7vw;
-
-    bottom: 25px;
-
-}
-
-
-.cta-footer span:nth-child(2) {
-
-    display: none;
-
-}
-
-
-.cta-button {
-
-    margin-top: 35px;
-
-}
-}
 
 
 /* =========================================
@@ -1974,4 +1614,460 @@ a {
     z-index: 8;
 
     transform-origin: left;
+}
+
+/* =========================================================
+   ÉLAN — MOBILE EXPERIENCE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* =====================================================
+       GLOBAL
+    ===================================================== */
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* =====================================================
+       NAVIGATION
+    ===================================================== */
+
+    .site-nav {
+        padding: 20px 7vw;
+    }
+
+    .nav-logo {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 7px;
+        letter-spacing: 0.16em;
+    }
+
+
+    /* =====================================================
+       HERO
+       Keep this mostly unchanged because desktop/mobile
+       hero is already working well.
+    ===================================================== */
+
+    .hero {
+        height: 100svh;
+        min-height: 650px;
+    }
+
+    .hero-content {
+        margin-left: 7vw;
+        margin-top: 5vh;
+    }
+
+    .eyebrow {
+        font-size: 8px;
+        margin-bottom: 22px;
+        letter-spacing: 0.2em;
+    }
+
+    .hero-title {
+        font-size: clamp(58px, 16vw, 92px);
+        line-height: 0.84;
+    }
+
+    .hero-description {
+        margin-top: 25px;
+        font-size: 11px;
+    }
+
+    .watch-wrapper {
+        width: 82vw;
+        right: -5vw;
+        top: 65%;
+    }
+
+    .scroll-indicator {
+        bottom: 18px;
+        font-size: 7px;
+    }
+
+
+    /* =====================================================
+       WATCH SCROLL EXPERIENCE
+       IMPORTANT: reduce 400vh on mobile
+    ===================================================== */
+
+    .watch-scroll {
+        height: 260vh;
+        min-height: 0;
+    }
+
+    .watch-scroll-inner {
+        height: 100svh;
+        min-height: 620px;
+    }
+
+
+    /* TEXT */
+
+    .scroll-copy {
+        padding-left: 5vw;
+        width: 100%;
+        align-items: flex-start;
+        padding-top: 28vh;
+    }
+
+    .scroll-line {
+        font-size: clamp(
+            48px,
+            15vw,
+            78px
+        );
+
+        line-height: 0.84;
+        letter-spacing: -0.055em;
+    }
+
+
+    /* WATCH */
+
+    .scroll-watch-wrapper {
+        width: 78vw;
+
+        right: -2vw;
+
+        top: 57%;
+
+        transform: translateY(-50%);
+
+        z-index: 3;
+    }
+
+    .scroll-watch {
+        width: 100%;
+    }
+
+
+    /* PROGRESS */
+
+    .scroll-progress {
+        right: 18px;
+
+        top: 50%;
+
+        gap: 9px;
+
+        font-size: 7px;
+    }
+
+    .progress-line {
+        height: 55px;
+    }
+
+
+    /* =====================================================
+       PARALLAX
+    ===================================================== */
+
+    .parallax-section {
+        height: 100vh;
+        min-height: 650px;
+    }
+
+    .parallax-stage {
+        height: 100svh;
+    }
+
+    .parallax-background {
+        inset: -4%;
+    }
+
+    .parallax-title {
+        left: 6vw;
+        top: 30%;
+
+        font-size: clamp(
+            50px,
+            15vw,
+            82px
+        );
+
+        line-height: 0.84;
+    }
+
+    .parallax-title span:last-child {
+        margin-left: 7vw;
+    }
+
+    .parallax-watch {
+        width: 72vw;
+
+        right: -3vw;
+
+        top: 62%;
+    }
+
+    .parallax-description {
+        left: 7vw;
+
+        bottom: 8%;
+
+        max-width: 170px;
+
+        font-size: 10px;
+
+        line-height: 1.6;
+    }
+
+    .parallax-label {
+        left: 7vw;
+        right: 7vw;
+
+        top: 25px;
+
+        font-size: 7px;
+    }
+
+    .parallax-stage::before {
+        left: 7vw;
+
+        top: 43px;
+
+        width: 28px;
+    }
+
+
+    /* =====================================================
+       COLLECTION
+    ===================================================== */
+
+    .collection {
+        padding: 10vh 7vw;
+    }
+
+
+    /* HEADER */
+
+    .collection-header {
+        margin-bottom: 9vh;
+    }
+
+    .collection-header > span {
+        margin-bottom: 22px;
+        font-size: 7px;
+    }
+
+    .collection-header h2 {
+        font-size: clamp(
+            60px,
+            17vw,
+            95px
+        );
+
+        line-height: 0.82;
+    }
+
+    .collection-header p {
+        margin-top: 25px;
+        max-width: 230px;
+        font-size: 11px;
+    }
+
+
+    /* =====================================================
+       PRODUCT CARDS
+
+       Desktop = large editorial layout
+       Mobile = compact vertical editorial layout
+    ===================================================== */
+
+    .collection-item,
+    .collection-item-reverse {
+
+        display: flex;
+
+        flex-direction: column;
+
+        min-height: 0;
+
+        height: auto;
+
+        margin-bottom: 14vh;
+
+        gap: 0;
+    }
+
+
+    /* NUMBER */
+
+    .collection-number {
+
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        margin-bottom: 18px;
+
+        font-size: 8px;
+    }
+
+
+    /* IMAGE */
+
+    .collection-image {
+
+        width: 100%;
+
+        height: auto;
+
+        overflow: hidden;
+
+        cursor: default;
+    }
+
+    .collection-image img {
+
+        width: 100%;
+
+        aspect-ratio: 4 / 5;
+
+        object-fit: cover;
+    }
+
+
+    /* INFO */
+
+    .collection-info {
+
+        width: 100%;
+
+        padding: 28px 0 0;
+    }
+
+    .collection-info > span {
+
+        margin-bottom: 18px;
+
+        font-size: 8px;
+    }
+
+    .collection-info h3 {
+
+        font-size: clamp(
+            42px,
+            13vw,
+            68px
+        );
+
+        line-height: 0.88;
+    }
+
+    .collection-info p {
+
+        max-width: 230px;
+
+        margin-top: 22px;
+
+        font-size: 11px;
+
+        line-height: 1.65;
+    }
+
+    .collection-link {
+
+        margin-top: 25px;
+
+        font-size: 8px;
+    }
+
+
+    /* Reverse products become normal vertical
+       editorial flow on mobile */
+
+    .collection-item-reverse .collection-image {
+        order: 1;
+    }
+
+    .collection-item-reverse .collection-info {
+        order: 2;
+    }
+
+
+    /* =====================================================
+       FINAL CTA
+    ===================================================== */
+
+    .final-cta {
+        min-height: 100svh;
+    }
+
+    .cta-inner {
+        min-height: 100svh;
+
+        padding: 8vh 7vw;
+    }
+
+    .cta-label {
+        margin-bottom: 40px;
+        font-size: 7px;
+    }
+
+    .cta-title {
+        font-size: clamp(
+            62px,
+            17vw,
+            100px
+        );
+
+        line-height: 0.8;
+    }
+
+    .cta-title span:last-child {
+        margin-left: 9vw;
+    }
+
+    .cta-description {
+        margin-top: 38px;
+
+        max-width: 230px;
+
+        font-size: 11px;
+    }
+
+    .cta-button {
+        margin-top: 30px;
+
+        padding: 16px 20px;
+
+        font-size: 8px;
+    }
+
+    .cta-footer {
+        left: 7vw;
+        right: 7vw;
+        bottom: 22px;
+
+        font-size: 7px;
+    }
+
+    .cta-footer span:nth-child(2) {
+        display: none;
+    }
+
+
+    /* =====================================================
+       CUSTOM CURSOR
+       Hide it on touch devices
+    ===================================================== */
+
+    .custom-cursor {
+        display: none;
+    }
 }
